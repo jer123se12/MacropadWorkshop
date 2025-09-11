@@ -1484,7 +1484,7 @@
 		(uuid "4159047f-b3e4-4198-9e8b-cb05da668875")
 	)
 	(junction
-		(at 157.48 69.85)
+		(at 118.11 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a0eabef-30f6-4505-ad29-41fbd15bc1c5")
@@ -1506,12 +1506,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2507db7-6925-4ee6-a184-69cb7da39c67")
-	)
-	(junction
-		(at 138.43 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bca8df03-97ae-40bc-a4e0-f91323b967d7")
 	)
 	(junction
 		(at 198.12 118.11)
@@ -1579,7 +1573,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 97.79) (xy 91.44 93.98)
+			(xy 104.14 133.35) (xy 104.14 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1609,16 +1603,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 59.69) (xy 125.73 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2601c5b7-45a7-4808-8204-6d26b6fd581e")
-	)
-	(wire
-		(pts
 			(xy 50.8 43.18) (xy 50.8 45.72)
 		)
 		(stroke
@@ -1629,7 +1613,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 59.69) (xy 180.34 69.85)
+			(xy 140.97 67.31) (xy 140.97 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1639,7 +1623,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 69.85) (xy 138.43 69.85)
+			(xy 96.52 77.47) (xy 118.11 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1649,7 +1633,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 93.98) (xy 104.14 93.98)
+			(xy 104.14 129.54) (xy 116.84 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1659,7 +1643,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 59.69) (xy 135.89 69.85)
+			(xy 96.52 67.31) (xy 96.52 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1669,7 +1653,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 69.85) (xy 157.48 69.85)
+			(xy 140.97 77.47) (xy 118.11 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1686,6 +1670,16 @@
 			(type default)
 		)
 		(uuid "3a57bc05-e863-4a45-a647-3a2d4f8735c2")
+	)
+	(wire
+		(pts
+			(xy 83.82 67.31) (xy 86.36 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d920fce-5517-43ba-9d52-3dcc1a8badab")
 	)
 	(wire
 		(pts
@@ -1709,7 +1703,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 59.69) (xy 170.18 59.69)
+			(xy 125.73 67.31) (xy 130.81 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1729,7 +1723,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 91.44) (xy 104.14 91.44)
+			(xy 104.14 127) (xy 116.84 127)
 		)
 		(stroke
 			(width 0)
@@ -1799,7 +1793,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 88.9) (xy 91.44 91.44)
+			(xy 104.14 124.46) (xy 104.14 127)
 		)
 		(stroke
 			(width 0)
@@ -1816,6 +1810,16 @@
 			(type default)
 		)
 		(uuid "816b8e3e-d153-4cf6-a357-94401a5b1298")
+	)
+	(wire
+		(pts
+			(xy 118.11 77.47) (xy 118.11 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89aab444-8809-42b3-94a2-62babd2eb269")
 	)
 	(wire
 		(pts
@@ -1939,7 +1943,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 59.69) (xy 157.48 69.85)
+			(xy 118.11 67.31) (xy 118.11 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1949,23 +1953,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 59.69) (xy 147.32 59.69)
+			(xy 104.14 67.31) (xy 107.95 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e7d18c21-179e-4c14-9139-1b6996f7e9fe")
-	)
-	(wire
-		(pts
-			(xy 157.48 69.85) (xy 138.43 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eab4e051-9488-4394-a8aa-fbdb9241f9a0")
 	)
 	(wire
 		(pts
@@ -1999,7 +1993,7 @@
 	)
 	(global_label "K1"
 		(shape input)
-		(at 120.65 59.69 180)
+		(at 83.82 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2009,7 +2003,7 @@
 		)
 		(uuid "0eb3d8e0-439a-44b0-8c2b-a76326985dd1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.1853 59.69 0)
+			(at 78.3553 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2065,7 +2059,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 104.14 86.36 180)
+		(at 116.84 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2075,7 +2069,7 @@
 		)
 		(uuid "6397146e-e570-4ebf-9a44-0ad2b3816da7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.6472 86.36 0)
+			(at 110.3472 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2131,7 +2125,7 @@
 	)
 	(global_label "K3"
 		(shape input)
-		(at 165.1 59.69 180)
+		(at 125.73 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2141,7 +2135,7 @@
 		)
 		(uuid "a7eeb380-728b-4f0d-a0ad-34a02fb23500")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.6353 59.69 0)
+			(at 120.2653 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2219,7 +2213,7 @@
 	)
 	(global_label "K2"
 		(shape input)
-		(at 143.51 59.69 180)
+		(at 104.14 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2229,7 +2223,7 @@
 		)
 		(uuid "bfd95719-8a02-4585-91fe-fbcd4bcac593")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.0453 59.69 0)
+			(at 98.6753 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2263,7 +2257,7 @@
 	)
 	(global_label "SDA"
 		(shape input)
-		(at 104.14 88.9 180)
+		(at 116.84 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2273,7 +2267,7 @@
 		)
 		(uuid "d7cce53e-72da-4d9e-9e3f-27d23490f2f5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.5867 88.9 0)
+			(at 110.2867 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2307,7 +2301,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 138.43 69.85 0)
+		(at 118.11 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2316,7 +2310,7 @@
 		(fields_autoplaced yes)
 		(uuid "09b20e07-d7eb-45ae-9dea-a3b87abd31ce")
 		(property "Reference" "#PWR02"
-			(at 138.43 76.2 0)
+			(at 118.11 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2325,7 +2319,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 74.93 0)
+			(at 118.11 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2333,7 +2327,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 69.85 0)
+			(at 118.11 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2342,7 +2336,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 69.85 0)
+			(at 118.11 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2351,7 +2345,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 138.43 69.85 0)
+			(at 118.11 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2373,7 +2367,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 109.22 91.44 180)
+		(at 121.92 127 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2382,7 +2376,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a32eac0-293e-4322-aa7c-8c7d3bc8ebfd")
 		(property "Reference" "J1"
-			(at 110.49 88.8999 0)
+			(at 123.19 124.4599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2391,7 +2385,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 110.49 91.4399 0)
+			(at 123.19 126.9999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2400,7 +2394,7 @@
 			)
 		)
 		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
-			(at 109.22 91.44 0)
+			(at 121.92 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2409,7 +2403,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 109.22 91.44 0)
+			(at 121.92 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2418,7 +2412,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 109.22 91.44 0)
+			(at 121.92 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2525,7 +2519,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 97.79 0)
+		(at 104.14 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2534,7 +2528,7 @@
 		(fields_autoplaced yes)
 		(uuid "1bdffb34-848d-4d30-8ebd-fb09eac49c28")
 		(property "Reference" "#PWR05"
-			(at 91.44 104.14 0)
+			(at 104.14 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2543,7 +2537,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 102.87 0)
+			(at 104.14 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2551,7 +2545,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 97.79 0)
+			(at 104.14 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2560,7 +2554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 97.79 0)
+			(at 104.14 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2569,7 +2563,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 97.79 0)
+			(at 104.14 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3245,7 +3239,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 152.4 59.69 0)
+		(at 113.03 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3254,7 +3248,7 @@
 		(fields_autoplaced yes)
 		(uuid "78ff7396-a5f2-47bb-88af-4c7d9304227e")
 		(property "Reference" "SW2"
-			(at 152.4 53.34 0)
+			(at 113.03 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3262,7 +3256,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 152.4 55.88 0)
+			(at 113.03 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3270,7 +3264,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 152.4 59.69 0)
+			(at 113.03 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3279,7 +3273,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 152.4 59.69 0)
+			(at 113.03 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3288,7 +3282,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 152.4 59.69 0)
+			(at 113.03 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3379,7 +3373,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 91.44 88.9 0)
+		(at 104.14 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3388,7 +3382,7 @@
 		(fields_autoplaced yes)
 		(uuid "bbf0f470-6659-42f9-92f5-53286f1a943f")
 		(property "Reference" "#PWR04"
-			(at 91.44 92.71 0)
+			(at 104.14 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3397,7 +3391,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 91.44 83.82 0)
+			(at 104.14 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3405,7 +3399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 88.9 0)
+			(at 104.14 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3414,7 +3408,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 88.9 0)
+			(at 104.14 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3423,7 +3417,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 91.44 88.9 0)
+			(at 104.14 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3445,7 +3439,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 130.81 59.69 0)
+		(at 91.44 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3454,7 +3448,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb06074b-737a-4d1f-9f3a-a4e5f553aa03")
 		(property "Reference" "SW1"
-			(at 130.81 53.34 0)
+			(at 91.44 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3462,7 +3456,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 130.81 55.88 0)
+			(at 91.44 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3470,7 +3464,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 130.81 59.69 0)
+			(at 91.44 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3479,7 +3473,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 130.81 59.69 0)
+			(at 91.44 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3488,7 +3482,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 130.81 59.69 0)
+			(at 91.44 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3513,7 +3507,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 175.26 59.69 0)
+		(at 135.89 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3522,7 +3516,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2e223a1-104b-4a8d-b2ab-2d79d8abd109")
 		(property "Reference" "SW3"
-			(at 175.26 53.34 0)
+			(at 135.89 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3530,7 +3524,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 175.26 55.88 0)
+			(at 135.89 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3538,7 +3532,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 175.26 59.69 0)
+			(at 135.89 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3547,7 +3541,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 175.26 59.69 0)
+			(at 135.89 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3556,7 +3550,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 175.26 59.69 0)
+			(at 135.89 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
