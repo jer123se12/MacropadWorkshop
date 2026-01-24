@@ -19,6 +19,8 @@
 2. Save
 3. Code should auto-reload and you can press the right-most button to test. it should press `f`
 
+**Note:** If using version 2 of the macropad, use `realCode_v2.py` instead of `code.py`.
+
 
 # Links and Resources
 [Circuit python docs](https://docs.circuitpython.org/en/latest/README.html)
