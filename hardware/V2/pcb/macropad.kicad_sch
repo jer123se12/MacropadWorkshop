@@ -1091,6 +1091,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 52.07) (xy 76.2 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3800b384-ac94-4f2d-9578-3734534b6103")
+	)
+	(wire
+		(pts
 			(xy 83.82 67.31) (xy 86.36 67.31)
 		)
 		(stroke
@@ -1101,6 +1111,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 52.07) (xy 76.2 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ad755d1-1206-4e02-8bbc-e6233dcc0153")
+	)
+	(wire
+		(pts
 			(xy 125.73 67.31) (xy 130.81 67.31)
 		)
 		(stroke
@@ -1108,16 +1128,6 @@
 			(type default)
 		)
 		(uuid "650d157a-07f8-40d6-b49c-0130e8918406")
-	)
-	(wire
-		(pts
-			(xy 52.07 80.01) (xy 52.07 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69d41cf1-47e7-4398-ab87-7fab161679aa")
 	)
 	(wire
 		(pts
@@ -1203,22 +1213,22 @@
 	)
 	(global_label "K3"
 		(shape input)
-		(at 67.31 72.39 0)
+		(at 38.1 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4cd38771-a080-47b0-b3dc-346a1db68d13")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.7747 72.39 0)
+			(at 32.6353 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -1357,23 +1367,87 @@
 	)
 	(global_label "K1"
 		(shape input)
-		(at 38.1 74.93 180)
+		(at 67.31 72.39 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d191a711-98db-494c-93ab-ce7d1a77fb94")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.6353 74.93 0)
+			(at 72.7747 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 167.64 132.08 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07267de5-11f7-4dfb-b030-23d88ed72e14")
+		(property "Reference" "H5"
+			(at 170.18 130.8099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 170.18 133.3499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_5mm"
+			(at 167.64 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 167.64 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "macropad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "H5")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -2104,7 +2178,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 85.09 0)
+		(at 76.2 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2113,7 +2187,7 @@
 		(fields_autoplaced yes)
 		(uuid "e0106073-c012-4406-a76b-e8f3ab4d75bd")
 		(property "Reference" "#PWR01"
-			(at 52.07 91.44 0)
+			(at 76.2 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2122,7 +2196,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 52.07 90.17 0)
+			(at 76.2 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2130,7 +2204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 85.09 0)
+			(at 76.2 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2139,7 +2213,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 85.09 0)
+			(at 76.2 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2148,7 +2222,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 85.09 0)
+			(at 76.2 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
