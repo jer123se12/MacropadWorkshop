@@ -1,8 +1,10 @@
-#SPIC Macropad workshop
+# SPIC Macropad workshop
 
 Files and materials for SPIC macropad workshop!
+This is the new fork of the original following the passing down of the project from the original owners to a new batch of students. 
 
-contains the following:
+---
+## This repo contains the following:
 
 PCB designs
 Lazercut files
@@ -11,11 +13,15 @@ instruction sheet
 
 ---
 
-Parts required: [sheets](https://docs.google.com/spreadsheets/d/10PAvryVkDm6kCQHAfrrYZ1yRVmOGPIZErU8dd401oo8/edit?usp=sharing)
-
-there have been like 5 runs so far :D
+## Parts required: To be updated
 
 ---
+### Run count: 
+
+5
+
+---
+Notes
 
 If fabricating the pcbs with jlcpcb, you can use the premade zip folder in `pcb/jlcpcb/production_files/GERBER-macropad.zip`
 
